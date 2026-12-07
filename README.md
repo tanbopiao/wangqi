@@ -1,4 +1,7 @@
 # wangqi
+
+[中文](README.md) | English
+
 望气·向量语义检索 | WANGQI · ZONGYUAN-ROOT Daotong Component
 
 ## Install
